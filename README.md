@@ -14,7 +14,7 @@ A lightweight **Retrieval-Augmented Generation (RAG)** system for chatting with 
 | Name | GitHub |
 |------|--------|
 | Harsk Kumar Sinha | [GitHub](https://github.com/nityam-vasu) |
-| Vaishnavi Majumdar | [GitHub](https://github.com/feeltheFIRE79) |
+| Vaishnavi Majumdar | [GitHub]((https://github.com/VaishnaviMajumdar0928)) |
 | Ankita Sahu | [GitHub](https://github.com/Ankita00400) |
 | Poonam Kalihari | [GitHub](https://github.com/Poonam-1105) |
 
